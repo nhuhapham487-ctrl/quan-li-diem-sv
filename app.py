@@ -77,6 +77,6 @@ ax.grid(axis="x", linestyle="--", alpha=0.4)
 st.pyplot(fig)
 
 st.markdown(
-    "<p style='font-size: 12px; color: gray; text-align: center;'>Người tạo: HỌ TÊN - MSSV: XXXXXXXX</p>",
+    "<p style='font-size: 12px; color: gray; text-align: center;'>Người tạo: PHAM NGUYEN NHU HA MSSV:051308004068
     unsafe_allow_html=True,
 )
